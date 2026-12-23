@@ -3,10 +3,35 @@ Supply chain management UI by Yogesh Thakur • Data Alcott Systems • UX-LOG-0
 
 [Internship brief](https://www.freeinternships.in/ui-ux-internship/virtual-ui-ux-internship-supply-chain-ux-log-005.php) · [GitHub Projects](https://github.com/users/yogeshthakur260007-cloud/projects/3) · [Figma design](https://www.figma.com/design/Ls61sLz7CXsq4V0f4MHXfb/ChainFlow) · [Figma walkthrough](https://www.figma.com/proto/Ls61sLz7CXsq4V0f4MHXfb/ChainFlow?node-id=1-2&starting-point-node-id=1%3A2)
 
+[Download ZIP](https://github.com/yogeshthakur260007-cloud/ChainFlow-Supply-Chain-Management/archive/refs/heads/main.zip) · [Demo video](docs/ChainFlow-Demo.mp4) · [Report](docs/Report.pdf) · [Screen gallery](#screen-gallery)
+
 ![ChainFlow dashboard](screenshots/1440-1.jpg)
 
 ## Open the prototype
 Download the repository, extract it and open index.html in a browser. No install or server is needed. The optional Google Fonts stylesheet uses the internet. Use the sample login and skip or complete the tour. Refresh to reset the demo.
+
+## Project files
+
+| Area | Files |
+| --- | --- |
+| Browser prototype | [index.html](index.html) · [styles.css](styles.css) · [app.js](app.js) |
+| Artwork | [Logo](assets/logo.svg) · [Port illustration](assets/port.svg) |
+| Handoff | [Design guide](Design.md) · [Documentation](docs/) · [Screenshots](screenshots/) |
+
+## Screen gallery
+
+| Screen | Desktop | Tablet | Phone |
+| --- | --- | --- | --- |
+| Sign in | [1440 px](screenshots/1440-0.jpg) | [768 px](screenshots/768-0.jpg) | [375 px](screenshots/375-0.jpg) |
+| Overview | [1440 px](screenshots/1440-1.jpg) | [768 px](screenshots/768-1.jpg) | [375 px](screenshots/375-1.jpg) |
+| Suppliers | [1440 px](screenshots/1440-2.jpg) | [768 px](screenshots/768-2.jpg) | [375 px](screenshots/375-2.jpg) |
+| Procurement | [1440 px](screenshots/1440-3.jpg) | [768 px](screenshots/768-3.jpg) | [375 px](screenshots/375-3.jpg) |
+| Inventory | [1440 px](screenshots/1440-4.jpg) | [768 px](screenshots/768-4.jpg) | [375 px](screenshots/375-4.jpg) |
+| Logistics | [1440 px](screenshots/1440-5.jpg) | [768 px](screenshots/768-5.jpg) | [375 px](screenshots/375-5.jpg) |
+| Analytics | [1440 px](screenshots/1440-6.jpg) | [768 px](screenshots/768-6.jpg) | [375 px](screenshots/375-6.jpg) |
+| Alerts | [1440 px](screenshots/1440-7.jpg) | [768 px](screenshots/768-7.jpg) | [375 px](screenshots/375-7.jpg) |
+| Documents | [1440 px](screenshots/1440-8.jpg) | [768 px](screenshots/768-8.jpg) | [375 px](screenshots/375-8.jpg) |
+| Settings | [1440 px](screenshots/1440-9.jpg) | [768 px](screenshots/768-9.jpg) | [375 px](screenshots/375-9.jpg) |
 
 ## Try these workflows
 1. Select Manager, open Procurement, choose PO-8042 and approve it. The orders table updates.
