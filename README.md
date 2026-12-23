@@ -7,6 +7,12 @@ Supply chain management UI by Yogesh Thakur • Data Alcott Systems • UX-LOG-0
 
 ![ChainFlow dashboard](screenshots/1440-1.jpg)
 
+## Figma prototypes
+
+[Desktop · 1440 px](https://www.figma.com/proto/Ls61sLz7CXsq4V0f4MHXfb/ChainFlow?node-id=1-2&starting-point-node-id=1%3A2) | [Tablet · 768 px](https://www.figma.com/proto/Ls61sLz7CXsq4V0f4MHXfb/ChainFlow?node-id=1-12&starting-point-node-id=1%3A12) | [Phone · 375 px](https://www.figma.com/proto/Ls61sLz7CXsq4V0f4MHXfb/ChainFlow?node-id=1-23&starting-point-node-id=1%3A23)
+
+[Design system](https://www.figma.com/design/Ls61sLz7CXsq4V0f4MHXfb/ChainFlow?node-id=5-2) · [Wireframes and flows](https://www.figma.com/design/Ls61sLz7CXsq4V0f4MHXfb/ChainFlow?node-id=5-51) · [Saved handoff version](https://www.figma.com/design/Ls61sLz7CXsq4V0f4MHXfb/ChainFlow?version-id=2436196435955999191)
+
 ## Open the prototype
 Download the repository, extract it and open index.html in a browser. No install or server is needed. The optional Google Fonts stylesheet uses the internet. Use the sample login and skip or complete the tour. Refresh to reset the demo.
 
